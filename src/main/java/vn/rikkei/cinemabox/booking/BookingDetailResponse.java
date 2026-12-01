@@ -14,7 +14,7 @@ public record BookingDetailResponse(
         Long totalAmount,
         String status) {
 
-    public static BookingDetailResponse from(vn.rikkei.cinemabox.bookintg.Booking booking) {
+    public static BookingDetailResponse from(Booking booking) {
         return new BookingDetailResponse(
                 booking.getId(),
                 booking.getCustomer().getFullName(),

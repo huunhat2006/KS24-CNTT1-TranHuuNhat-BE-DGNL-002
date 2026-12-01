@@ -1,4 +1,4 @@
-package vn.rikkei.cinemabox.bookintg;
+package vn.rikkei.cinemabox.booking;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
